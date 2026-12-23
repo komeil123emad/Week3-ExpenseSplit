@@ -2,6 +2,7 @@
   "version": 2,
   "sessionId": "session-251e019d-408a-4270-a1e3-e82875240478",
   "cwd": "/home/hossein/AndroidStudioProjects/MyApplication2",
+  "updatedAt": 1798055586883,
   "checkpoints": [
     {
       "turn": 2,
@@ -11,9 +12,29 @@
       "untracked": [
         "transcript.md"
       ],
+      "truncated": false,
+      "after": {
+        "commit": "2f72415d516e9bc89c009dc00fe297e2b78e07ed",
+        "time": 1798055469949
+      }
+    },
+    {
+      "turn": 3,
+      "commit": "2f72415d516e9bc89c009dc00fe297e2b78e07ed",
+      "parent": "2f72415d516e9bc89c009dc00fe297e2b78e07ed",
+      "time": 1798055469959,
+      "untracked": [],
+      "truncated": false
+    },
+    {
+      "turn": 4,
+      "commit": "2f72415d516e9bc89c009dc00fe297e2b78e07ed",
+      "parent": "2f72415d516e9bc89c009dc00fe297e2b78e07ed",
+      "time": 1798055586616,
+      "untracked": [],
       "truncated": false
     }
   ],
   "rolls": [],
-  "updatedAt": 1798054682417
+  "undos": []
 }
