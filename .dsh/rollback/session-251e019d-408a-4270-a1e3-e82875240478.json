@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "sessionId": "session-251e019d-408a-4270-a1e3-e82875240478",
+  "cwd": "/home/hossein/AndroidStudioProjects/MyApplication2",
+  "checkpoints": [
+    {
+      "turn": 2,
+      "commit": "0264d15a97c0029cd84bfe0044a47c31c6f940cc",
+      "parent": "eeafddd2b1d4921d2cb52428624f235dca89a784",
+      "time": 1798054682248,
+      "untracked": [
+        "transcript.md"
+      ],
+      "truncated": false
+    }
+  ],
+  "rolls": [],
+  "updatedAt": 1798054682417
+}
